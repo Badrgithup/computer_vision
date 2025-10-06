@@ -1,0 +1,34 @@
+[0.892s] Invoking command in '/home/badr/eurobot_ws/eurobot_vision': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/eurobot_vision build --build-base /home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/build install --record /home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/install.log --single-version-externally-managed install_data
+[1.110s] running egg_info
+[1.110s] creating build/eurobot_vision/eurobot_vision.egg-info
+[1.127s] writing build/eurobot_vision/eurobot_vision.egg-info/PKG-INFO
+[1.127s] writing dependency_links to build/eurobot_vision/eurobot_vision.egg-info/dependency_links.txt
+[1.127s] writing requirements to build/eurobot_vision/eurobot_vision.egg-info/requires.txt
+[1.127s] writing top-level names to build/eurobot_vision/eurobot_vision.egg-info/top_level.txt
+[1.127s] writing manifest file 'build/eurobot_vision/eurobot_vision.egg-info/SOURCES.txt'
+[1.161s] reading manifest file 'build/eurobot_vision/eurobot_vision.egg-info/SOURCES.txt'
+[1.161s] writing manifest file 'build/eurobot_vision/eurobot_vision.egg-info/SOURCES.txt'
+[1.161s] running build
+[1.161s] running build_py
+[1.161s] creating /home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/build
+[1.161s] creating /home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/build/lib
+[1.161s] creating /home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/build/lib/eurobot_vision
+[1.161s] copying eurobot_vision/__init__.py -> /home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/build/lib/eurobot_vision
+[1.161s] running install
+[1.166s] running install_lib
+[1.183s] creating /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/lib/python3.12/site-packages/eurobot_vision
+[1.183s] copying /home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/build/lib/eurobot_vision/__init__.py -> /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/lib/python3.12/site-packages/eurobot_vision
+[1.183s] byte-compiling /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/lib/python3.12/site-packages/eurobot_vision/__init__.py to __init__.cpython-312.pyc
+[1.183s] running install_data
+[1.183s] creating /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/share
+[1.183s] creating /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/share/ament_index
+[1.183s] creating /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/share/ament_index/resource_index
+[1.183s] creating /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/share/ament_index/resource_index/packages
+[1.183s] copying resource/eurobot_vision -> /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/share/ament_index/resource_index/packages
+[1.184s] creating /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/share/eurobot_vision
+[1.184s] copying package.xml -> /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/share/eurobot_vision
+[1.184s] running install_egg_info
+[1.201s] Copying build/eurobot_vision/eurobot_vision.egg-info to /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/lib/python3.12/site-packages/eurobot_vision-0.0.0-py3.12.egg-info
+[1.201s] running install_scripts
+[1.312s] writing list of installed files to '/home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/install.log'
+[1.332s] Invoked command in '/home/badr/eurobot_ws/eurobot_vision' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/eurobot_vision build --build-base /home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/build install --record /home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/install.log --single-version-externally-managed install_data

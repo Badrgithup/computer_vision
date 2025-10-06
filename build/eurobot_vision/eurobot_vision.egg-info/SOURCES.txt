@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+eurobot_vision/__init__.py
+eurobot_vision/camera_node.py
+eurobot_vision/decision_node.py
+eurobot_vision.egg-info/PKG-INFO
+eurobot_vision.egg-info/SOURCES.txt
+eurobot_vision.egg-info/dependency_links.txt
+eurobot_vision.egg-info/entry_points.txt
+eurobot_vision.egg-info/requires.txt
+eurobot_vision.egg-info/top_level.txt
+eurobot_vision.egg-info/zip-safe
+resource/eurobot_vision

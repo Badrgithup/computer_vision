@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>eurobot_vision</name>
+  <version>0.1.0</version>
+  <description>ROS 2 package for the Eurobot vision stack. Contains camera capture, decision/router node, ArUco and object-detection integration.</description>
+  <maintainer email="badreddine.younsi@example.com">Badreddine Younsi</maintainer>
+  <author email="badreddine.younsi@example.com">Badreddine Younsi</author>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <build_depend>rclpy</build_depend>
+  <build_depend>sensor_msgs</build_depend>
+  <build_depend>std_msgs</build_depend>
+  <build_depend>cv_bridge</build_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>image_transport</exec_depend>
+  <exec_depend>vision_msgs</exec_depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <url type="website">https://github.com/yourusername/eurobot_vision</url>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

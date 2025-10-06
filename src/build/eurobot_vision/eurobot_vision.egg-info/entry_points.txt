@@ -1,0 +1,3 @@
+[console_scripts]
+camera_node = eurobot_vision.camera_node:main
+decision_node = eurobot_vision.decision_node:main

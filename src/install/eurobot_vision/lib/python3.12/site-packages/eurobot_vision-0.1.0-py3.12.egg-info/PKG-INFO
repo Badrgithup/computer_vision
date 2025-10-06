@@ -1,0 +1,9 @@
+Metadata-Version: 2.1
+Name: eurobot-vision
+Version: 0.1.0
+Summary: Eurobot vision package (camera, decision/router, aruco & object pipelines)
+Author: Badreddine Younsi
+Author-email: badreddine.younsi@example.com
+Maintainer: Badreddine Younsi
+Maintainer-email: badreddine.younsi@example.com
+Classifier: Programming Language :: Python :: 3

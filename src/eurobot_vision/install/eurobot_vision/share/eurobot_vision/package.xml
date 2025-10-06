@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>eurobot_vision</name>
+  <version>0.0.0</version>
+  <description>TODO: Package description</description>
+  <maintainer email="badr@todo.todo">badr</maintainer>
+  <license>TODO: License declaration</license>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
+<?xml version="1.0"?>
+<package format="3">
+  <name>eurobot_vision</name>
+  <version>0.1.0</version>
+  <description>
+    ROS 2 package for the Eurobot vision stack.
+    Contains camera capture, decision/router node, ArUco and object-detection integration.
+  </description>
+
+  <maintainer email="badreddine.younsi@example.com">Badreddine Younsi</maintainer>
+  <author email="badreddine.younsi@example.com">Badreddine Younsi</author>
+
+  <!-- License: change if needed -->
+  <license>MIT</license>
+
+  <!-- Build tool -->
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <!-- Build and run dependencies -->
+  <build_depend>rclpy</build_depend>
+  <build_depend>sensor_msgs</build_depend>
+  <build_depend>std_msgs</build_depend>
+  <build_depend>cv_bridge</build_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+
+  <!-- Optional useful runtime dependencies -->
+  <exec_depend>image_transport</exec_depend>
+  <exec_depend>vision_msgs</exec_depend>
+
+  <!-- Python packages (not ROS packages) your nodes will likely import.
+       These are listed here as notes — install via pip or your system package manager:
+         - numpy
+         - opencv-python (or python3-opencv)
+         - PyYAML (if you use YAML configs)
+       They are not strict ROS "exec_depend" entries but it's helpful to document them.
+  -->
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <url type="website">https://github.com/yourusername/eurobot_vision</url>
+
+  <export>
+    <!-- ament_python packages declare the build type in setup.cfg/setup.py, but this is explicit too -->
+    <build_type>ament_python</build_type>
+    <!-- If you provide ROS messages or services, add exports here -->
+  </export>
+</package>

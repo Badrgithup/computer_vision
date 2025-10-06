@@ -1,0 +1,24 @@
+running egg_info
+writing build/eurobot_vision/eurobot_vision.egg-info/PKG-INFO
+writing dependency_links to build/eurobot_vision/eurobot_vision.egg-info/dependency_links.txt
+writing entry points to build/eurobot_vision/eurobot_vision.egg-info/entry_points.txt
+writing requirements to build/eurobot_vision/eurobot_vision.egg-info/requires.txt
+writing top-level names to build/eurobot_vision/eurobot_vision.egg-info/top_level.txt
+reading manifest file 'build/eurobot_vision/eurobot_vision.egg-info/SOURCES.txt'
+writing manifest file 'build/eurobot_vision/eurobot_vision.egg-info/SOURCES.txt'
+running build
+running build_py
+copying eurobot_vision/camera_node.py -> /home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/build/lib/eurobot_vision
+copying eurobot_vision/decision_node.py -> /home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/build/lib/eurobot_vision
+running install
+running install_lib
+copying /home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/build/lib/eurobot_vision/camera_node.py -> /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/lib/python3.12/site-packages/eurobot_vision
+copying /home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/build/lib/eurobot_vision/decision_node.py -> /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/lib/python3.12/site-packages/eurobot_vision
+byte-compiling /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/lib/python3.12/site-packages/eurobot_vision/camera_node.py to camera_node.cpython-312.pyc
+byte-compiling /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/lib/python3.12/site-packages/eurobot_vision/decision_node.py to decision_node.cpython-312.pyc
+running install_egg_info
+Copying build/eurobot_vision/eurobot_vision.egg-info to /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/lib/python3.12/site-packages/eurobot_vision-0.1.0-py3.12.egg-info
+running install_scripts
+Installing camera_node script to /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/lib/eurobot_vision
+Installing decision_node script to /home/badr/eurobot_ws/eurobot_vision/install/eurobot_vision/lib/eurobot_vision
+writing list of installed files to '/home/badr/eurobot_ws/eurobot_vision/build/eurobot_vision/install.log'

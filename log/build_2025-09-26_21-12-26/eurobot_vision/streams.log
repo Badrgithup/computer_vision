@@ -1,0 +1,25 @@
+[0.681s] Invoking command in '/home/badr/eurobot_ws/build/eurobot_vision': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/badr/eurobot_ws/build/eurobot_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/badr/eurobot_ws/install/eurobot_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/badr/eurobot_ws/build/eurobot_vision/build --no-deps symlink_data
+[0.971s] running develop
+[1.159s] running egg_info
+[1.159s] creating eurobot_vision.egg-info
+[1.178s] writing eurobot_vision.egg-info/PKG-INFO
+[1.178s] writing dependency_links to eurobot_vision.egg-info/dependency_links.txt
+[1.178s] writing entry points to eurobot_vision.egg-info/entry_points.txt
+[1.178s] writing requirements to eurobot_vision.egg-info/requires.txt
+[1.178s] writing top-level names to eurobot_vision.egg-info/top_level.txt
+[1.179s] writing manifest file 'eurobot_vision.egg-info/SOURCES.txt'
+[1.218s] reading manifest file 'eurobot_vision.egg-info/SOURCES.txt'
+[1.219s] writing manifest file 'eurobot_vision.egg-info/SOURCES.txt'
+[1.240s] running build_ext
+[1.240s] Creating /home/badr/eurobot_ws/install/eurobot_vision/lib/python3.12/site-packages/eurobot-vision.egg-link (link to .)
+[1.241s] Installing camera_node script to /home/badr/eurobot_ws/install/eurobot_vision/lib/eurobot_vision
+[1.241s] Installing decision_node script to /home/badr/eurobot_ws/install/eurobot_vision/lib/eurobot_vision
+[1.241s] 
+[1.241s] Installed /home/badr/eurobot_ws/build/eurobot_vision
+[1.241s] running symlink_data
+[1.241s] creating /home/badr/eurobot_ws/install/eurobot_vision/share/ament_index
+[1.241s] creating /home/badr/eurobot_ws/install/eurobot_vision/share/ament_index/resource_index
+[1.241s] creating /home/badr/eurobot_ws/install/eurobot_vision/share/ament_index/resource_index/packages
+[1.241s] symbolically linking /home/badr/eurobot_ws/build/eurobot_vision/resource/eurobot_vision -> /home/badr/eurobot_ws/install/eurobot_vision/share/ament_index/resource_index/packages
+[1.242s] symbolically linking /home/badr/eurobot_ws/build/eurobot_vision/package.xml -> /home/badr/eurobot_ws/install/eurobot_vision/share/eurobot_vision
+[1.280s] Invoked command in '/home/badr/eurobot_ws/build/eurobot_vision' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/badr/eurobot_ws/build/eurobot_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/badr/eurobot_ws/install/eurobot_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/badr/eurobot_ws/build/eurobot_vision/build --no-deps symlink_data

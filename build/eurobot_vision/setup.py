@@ -1,0 +1,1 @@
+/home/badr/eurobot_ws/src/eurobot_vision/setup.py

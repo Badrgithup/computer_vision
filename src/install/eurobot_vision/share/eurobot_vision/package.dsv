@@ -1,0 +1,3 @@
+source;share/eurobot_vision/hook/pythonpath.ps1
+source;share/eurobot_vision/hook/pythonpath.dsv
+source;share/eurobot_vision/hook/pythonpath.sh
